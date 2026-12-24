@@ -1,6 +1,11 @@
 ---
-name: 前后端规范性文档
+name: frontend-backend-spec
+version: "1.0.0"
+display_name: 前后端规范性文档
+display_name_en: Frontend & Backend Architecture Spec
 description: 专为没学过代码的小白与 AI 编程 Agent 制作的前后端目录结构与分层架构规范（扔给 Agent 即可直接执行）。覆盖前端标准目录划分（api/assets/components/layout/router/store/utils/views 及环境配置）与后端三层架构（Controller/Service/Mapper 职责边界与 common/config/constants/entity/exception/interceptor/utils 分包），并内置跨技术栈映射（Vue/React/Spring Boot/Node/Python）、反模式红线、交付自检清单与大白话汇报要求。当用户新建项目、整理混乱代码、做 Code Review、要求“按规范开发”或把本 Skill 交给 Agent 使用时触发。
+description_zh: 专为没学过代码的小白与 AI 编程 Agent 制作的前后端目录结构与分层架构规范（扔给 Agent 即可直接执行）。覆盖前端标准目录划分（api/assets/components/layout/router/store/utils/views 及环境配置）与后端三层架构（Controller/Service/Mapper 职责边界与 common/config/constants/entity/exception/interceptor/utils 分包），内置跨技术栈映射（Vue/React/Spring Boot/Node/Python）、反模式红线、交付自检清单与大白话汇报要求。
+description_en: Beginner-friendly frontend directory structure and backend three-layer architecture specification designed to be dropped directly into AI coding agents. Covers frontend folder conventions (api/assets/components/layout/router/store/utils/views and env configs), backend Controller/Service/Mapper boundaries, cross-stack mappings (Vue/React/Spring Boot/Node/Python), anti-pattern guardrails, delivery checklists, and plain-language reporting.
 ---
 
 # 前后端规范性文档（Agent 直接执行版）
